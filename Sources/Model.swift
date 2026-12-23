@@ -77,7 +77,7 @@ final class Draft: ObservableObject {
     @Published var card = Kartis() { didSet { write() } }
     @Published var photo: UIImage? = nil
 
-    private static var root: URL { FileManager.default.urls(for: .documentDirectory, in: .userDomainMask)[0] }
+    nonisolated private static var root: URL { FileManager.default.urls(for: .documentDirectory, in: .userDomainMask)[0] }
     private let file = Draft.root.appendingPathComponent("kartis.json")
     private let photoFile = Draft.root.appendingPathComponent("photo.jpg")
 
