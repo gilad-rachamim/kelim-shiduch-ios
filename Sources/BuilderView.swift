@@ -45,7 +45,7 @@ struct BuilderView: View {
                         .buttonStyle(.bordered)
                         .disabled(step == 0)
                     Button { step == last ? finish() : move(1) } label: {
-                        Text(step == last ? "לכרטיס המוכן" : "הלאה").bold().frame(maxWidth: .infinity, minHeight: 36)
+                        Text(step == last ? "לכרטיס המוכן" : "הלאה").bold().lineLimit(1).minimumScaleFactor(0.5).frame(maxWidth: .infinity, minHeight: 36)
                     }
                     .buttonStyle(.borderedProminent)
                     .accessibilityIdentifier("next")
